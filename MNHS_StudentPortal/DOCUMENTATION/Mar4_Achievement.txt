@@ -1,0 +1,7 @@
+MNHS STUDENT PORTAL
+
+1. Landing Page
+2. Admin Login (without DB)
+3. Teacher Login (without DB)
+4. Student Login (without DB)
+5. About Page
